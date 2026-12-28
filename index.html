@@ -3,24 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ava Tang — Photography</title>
+  <title>unholy-matrimony — Ava Tang</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Jost:wght@300;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost:wght@300;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
 </head>
-<body class="home" data-root="">
+<body data-root="../../">
+  <header class="site-head">
+    <a href="../../" class="logo">AVA TANG</a>
+    <ul class="menu">
+      <li><a href="../../portfolio/">Portfolio</a></li>
+      <li class="dropdown">
+        <button class="active">Series</button>
+        <ul class="dropdown-list"></ul>   <!-- filled in from the list in script.js -->
+      </li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <!-- Instagram + email: put your handle and email here -->
+    <div class="icons">
+      <a href="https://www.instagram.com/www_wholeheartedly/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="mailto:hello@avaatang.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg></a>
+    </div>
+  </header>
 
-  <nav class="side-links">
-    <a href="portfolio/">Portfolio</a>
-    <a href="series/">Series</a>
-    <a href="about/">About</a>
-  </nav>
+  <h1 class="page-title">unholy-matrimony</h1>
 
-  <!-- your photo is images/hero.jpg (set in style.css under .hero) -->
-  <main class="hero">
-    <h1 class="hero-name">Ava Tang</h1>
+  <!-- this series' photos: one line per photo -->
+  <main class="grid">
+    <img src="../../images/photo-05.jpg" alt="Photo by Ava Tang" loading="lazy">
+    <img src="../../images/photo-10.jpg" alt="Photo by Ava Tang" loading="lazy">
+    <img src="../../images/photo-13.jpg" alt="Photo by Ava Tang" loading="lazy">
+    <img src="../../images/photo-15.jpg" alt="Photo by Ava Tang" loading="lazy">
+    <img src="../../images/photo-09.jpg" alt="Photo by Ava Tang" loading="lazy">
+    <img src="../../images/photo-04.jpg" alt="Photo by Ava Tang" loading="lazy">
+    <img src="../../images/photo-16.jpg" alt="Photo by Ava Tang" loading="lazy">
+    <img src="../../images/photo-06.jpg" alt="Photo by Ava Tang" loading="lazy">
   </main>
 
+  <script src="../../script.js"></script>
 </body>
 </html>
